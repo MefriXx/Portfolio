@@ -1,5 +1,5 @@
 Projekt napisany przez Dawid Białogłowicz
-NR albumu 60301
+
 
 Sposób uruchamiania: w konsoli Pythona (użyty był python 3.13 z bibliotekami: random, time)
 
